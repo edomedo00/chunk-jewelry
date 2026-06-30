@@ -1,0 +1,196 @@
+.hero {
+  background-image: url("/images/hero.png");
+  background-size: cover;
+  background-position: start;
+  background-repeat: no-repeat;
+
+  height: 100vh;
+  color: white;
+
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 2.4rem;
+  padding: 4rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero_chaos {
+  grid-column: 3/11;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: auto;
+}
+
+.hero_bottom {
+  position: absolute;
+  bottom: 6rem;
+  width: 100%;
+  padding: 4rem 4rem 0rem 4rem;
+
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 2.4rem;
+  row-gap: 4rem;
+  align-items: center;
+}
+
+.hero_figure {
+  grid-column: 6/8;
+  justify-self: center;
+
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+}
+
+.hero_text {
+  grid-column: 3/11;
+}
+
+.first_images_section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.fis_jewl {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fis_model {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn_comprar {
+  position: absolute;
+  bottom: 10rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ec3218;
+  font-size: var(--font-size-xs);
+}
+
+.fis_chunk_summer {
+  position: absolute;
+  top: 8rem;
+  left: 4rem;
+
+  color: #ec3218;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.fis_2026 {
+  position: absolute;
+  top: 8rem;
+  right: 4rem;
+
+  color: #ec3218;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  z-index: 1000;
+}
+
+.carousel {
+  height: 80vh;
+
+  position: relative;
+}
+
+.carousel_head {
+  padding: 4rem;
+  display: flex;
+  justify-content: space-between;
+
+  color: #ec3218;
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.carousel_vermas {
+  background-color: #ffffff;
+
+  color: #ec3218;
+  font-size: var(--font-size-xs);
+}
+
+.carousel_track {
+  height: 100%;
+  display: flex;
+  /* align-items: center; */
+  gap: 4rem;
+  overflow-x: auto;
+  padding: 0 4rem 4rem;
+}
+
+.carousel_item {
+  flex: 0 0 30rem;
+  padding-bottom: 4rem;
+}
+
+.carousel_image_wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.carousel_item_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel_item_description {
+  margin-top: 2rem;
+  color: #ec3218;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.carousel_arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+
+  background-color: transparent;
+  width: 4rem;
+  height: 4rem;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.carousel_arrow_left {
+  left: 4rem;
+}
+
+.carousel_arrow_right {
+  right: 4rem;
+}
+
+.arrow_svg {
+  width: 4rem;
+  height: 4rem;
+  display: block;
+}

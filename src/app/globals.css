@@ -1,0 +1,115 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  --font-size-xs: 1.3rem;
+
+  box-sizing: border-box;
+  font-size: 62.5%;
+
+  /* scroll-behavior: smooth; */
+}
+
+@media only screen and (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+}
+@media only screen and (max-width: 56.25em) {
+  html {
+    font-size: 50%;
+  }
+}
+@media only screen and (min-width: 112.5em) {
+  html {
+    font-size: 75%;
+  }
+}
+
+body {
+  box-sizing: border-box;
+  font-family: var(--font-inter), Arial;
+  /* background-color: black; */
+}
+
+html,
+body {
+  /* cursor: none; */
+}
+
+@media only screen and (max-width: 56.25em) {
+  body {
+    padding: 0;
+  }
+}
+
+/* Lenis behaviour */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Hidden scrollbar */
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+.header {
+  background-color: transparent;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 4rem 0 4rem;
+  z-index: 10000;
+  mix-blend-mode: difference;
+}
+
+.btn {
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  font-family: inherit;
+  padding: 1rem 3rem;
+
+  cursor: pointer;
+}
+
+.btn-menu {
+  background-color: transparent;
+  padding-left: 0;
+}
+
+.logo-container {
+  mix-blend-mode: difference;
+}
+
+.logo {
+  width: 10rem;
+  height: auto;
+  mix-blend-mode: difference;
+}
